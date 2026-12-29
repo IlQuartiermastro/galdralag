@@ -1,0 +1,35 @@
+[
+    {
+        "$type":  "ModListMetadata, Wabbajack.Lib",
+        "title":  "Galdralag",
+        "description":  "A free Skyrim SE modlist built on Requiem: hard but fair combat, survival, a dark atmosphere and full ENB visuals. Playable in English or Italian (English voices). Requires Steam Skyrim SE with Anniversary Edition content.",
+        "author":  "IlQuartiermastro",
+        "maintainers":  [
+                            "github/IlQuartiermastro"
+                        ],
+        "game":  "skyrimspecialedition",
+        "tags":  [
+
+                 ],
+        "nsfw":  false,
+        "image_contains_title":  true,
+        "force_down":  false,
+        "links":  {
+                      "image":  "https://raw.githubusercontent.com/IlQuartiermastro/galdralag/main/copertina.jpg",
+                      "readme":  "https://raw.githubusercontent.com/IlQuartiermastro/galdralag/main/README.md",
+                      "download":  "https://authored-files.wabbajack.org/Galdralag.wabbajack_7c0cf1a6-555e-42d4-b70d-6f193dc374be",
+                      "machineURL":  "Galdralag",
+                      "discordURL":  ""
+                  },
+        "download_metadata":  {
+                                  "Hash":  "cOlcpJc6kMc=",
+                                  "Size":  4759302531,
+                                  "NumberOfArchives":  4207,
+                                  "SizeOfArchives":  243390167002,
+                                  "NumberOfInstalledFiles":  373610,
+                                  "SizeOfInstalledFiles":  327859708847,
+                                  "TotalSize":  571249875849
+                              },
+        "version":  "1.0.0"
+    }
+]
