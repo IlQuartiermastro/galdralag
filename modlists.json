@@ -17,19 +17,19 @@
         "links":  {
                       "image":  "https://raw.githubusercontent.com/IlQuartiermastro/galdralag/main/copertina.jpg",
                       "readme":  "https://raw.githubusercontent.com/IlQuartiermastro/galdralag/main/README.md",
-                      "download":  "https://authored-files.wabbajack.org/Galdralag.wabbajack_7c0cf1a6-555e-42d4-b70d-6f193dc374be",
+                      "download":  "https://authored-files.wabbajack.org/Galdralag.wabbajack_1f9e8ab6-b66b-4578-b73e-508890fb386f",
                       "machineURL":  "Galdralag",
                       "discordURL":  ""
                   },
         "download_metadata":  {
-                                  "Hash":  "cOlcpJc6kMc=",
-                                  "Size":  4759302531,
-                                  "NumberOfArchives":  4207,
-                                  "SizeOfArchives":  243390167002,
-                                  "NumberOfInstalledFiles":  373610,
-                                  "SizeOfInstalledFiles":  327859708847,
-                                  "TotalSize":  571249875849
+                                  "Hash":  "wHun6pcmV5k=",
+                                  "Size":  5031349013,
+                                  "NumberOfArchives":  4234,
+                                  "SizeOfArchives":  248155283298,
+                                  "NumberOfInstalledFiles":  386448,
+                                  "SizeOfInstalledFiles":  328593778464,
+                                  "TotalSize":  576749061762
                               },
-        "version":  "1.0.0"
+        "version":  "1.1.0"
     }
 ]

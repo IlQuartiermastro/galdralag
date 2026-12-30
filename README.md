@@ -55,6 +55,10 @@ Il pack è pesante. **Consigliati:** scheda video con 16 GB di memoria video e 6
 
 ---
 
+### Hai già la 1.0?
+
+In Wabbajack scegli di nuovo **Galdralag** e installa nella **stessa cartella** di prima, con la stessa cartella dei download. Poi **rifai i due passaggi a mano** qui sotto (ENB e PGPatcher).
+
 ### ENB: un passaggio a mano (obbligatorio, una volta sola)
 
 La licenza di ENB non permette di scaricarlo in automatico.
@@ -195,6 +199,10 @@ Recommended: 16 GB VRAM and 64 GB RAM (the test PC). Minimum requirements have n
 2. Choose **Galdralag** in the gallery, or install from the `.wabbajack` file.
 3. Pick an **empty** folder outside Program Files, Desktop, Documents, OneDrive and Steam, for example `D:\Galdralag`.
 4. Press **Install**. If it stops, press **Install** again with the same folders.
+
+### Already on 1.0?
+
+Pick **Galdralag** again in Wabbajack and install into the **same folder**, with the same downloads folder. Then **repeat the two manual steps** below (ENB and PGPatcher).
 
 ### ENB: one manual step (required, once)
 
